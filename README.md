@@ -17,6 +17,8 @@
 
 每次修改後，將更新檔案提交到同一個分支，GitHub Pages 就會重新發布。實際網址以 Pages 設定顯示為準。
 
+若網址顯示 404，請到儲存庫的 Actions 頁面確認 `pages build and deployment` 已成功完成。剛啟用 Pages 時，下一次提交可以觸發發布。部署成功後重新整理網站，讓瀏覽器取得最新頁面。電腦可使用尺寸預覽、照片比對與免相機操作練習，實際空間 AR 需要支援的手機裝置。
+
 官方部署說明
 https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
